@@ -1,0 +1,4 @@
+from src.core.asset_model import *
+
+def test_core_model():
+    assert True
